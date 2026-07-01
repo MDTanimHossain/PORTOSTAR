@@ -1,0 +1,68 @@
+/* all common style css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* google fonts */
+    font-family: "Poppins"
+}
+html {
+    scroll-behavior: smooth;
+}
+h1,h2,h3,h4,h5,h6,p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+ul,ol {
+    list-style: none;
+}
+/* all common style css end */
+/* header style css start */
+#headerPart{
+   
+}
+.navbar-brand{
+    
+}
+.navbar-brand img{
+    margin-top: 37px;
+    margin-bottom: 37px;
+}
+#headerPart .collapse ul li a{
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 1.5px;
+    color: #000000;
+    margin-right: 46px;
+}    
+.headerbtn button{
+    border: 0;
+    border-radius: 50px;
+    color: #FFFFFF;
+    background: #5E3BEE;
+    font-size: 14px;
+    font-weight: 500;
+    height: 40px;
+    width: 124px;
+}
+.headerbtn button i{
+    height: 16px;
+    width: 16px;
+    margin-left: 7px;
+}
+    /* header style css end */
+/* header style css start */
+/* header style css end */
+/* header style css start */
+/* header style css end */
+/* header style css start */
+/* header style css end */
+/* header style css start */
+/* header style css start */
+/* header style css start */
+/* header style css end */
