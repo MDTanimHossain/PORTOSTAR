@@ -1,65 +1,142 @@
 /* all common style css start */
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    /* google fonts */
-    font-family: "Poppins"
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* google fonts */
+  font-family: "Poppins";
 }
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
-h1,h2,h3,h4,h5,h6,p {
-    margin: 0;
-    padding: 0;
-    line-height: 0.8;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
 }
 img {
-    max-width: 100%;
-    display: block;
+  max-width: 100%;
+  display: block;
 }
-ul,ol {
-    list-style: none;
+ul,
+ol {
+  list-style: none;
 }
 /* all common style css end */
 /* header style css start */
-#headerPart{
-   
+#headerPart {
+  background: #f9f9fc;
 }
-.navbar-brand{
-    
+.navbar-brand {
 }
-.navbar-brand img{
-    margin-top: 37px;
-    margin-bottom: 37px;
+.navbar-brand img {
+  margin-top: 37px;
+  margin-bottom: 37px;
 }
-#headerPart .collapse ul li a{
-    font-size: 14px;
-    line-height: 22px;
-    letter-spacing: 1.5px;
-    color: #000000;
-    margin-right: 46px;
-}    
-.headerbtn button{
-    border: 0;
-    border-radius: 50px;
-    color: #FFFFFF;
-    background: #5E3BEE;
-    font-size: 14px;
-    font-weight: 500;
-    height: 40px;
-    width: 124px;
+#headerPart .collapse ul li a {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 1.5px;
+  color: #000000;
+  margin-right: 46px;
 }
-.headerbtn button i{
-    height: 16px;
-    width: 16px;
-    margin-left: 7px;
+.headerbtn button {
+  border: 0;
+  border-radius: 50px;
+  color: #ffffff;
+  background: #5e3bee;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  width: 124px;
 }
-    /* header style css end */
-/* header style css start */
+/* .headerbtn button i {
+  height: 16px;
+  width: 16px;
+  margin-left: 7px;
+} */
 /* header style css end */
-/* header style css start */
-/* header style css end */
+/* banner style css start */
+#bannerPart {
+  background: #f9f9fc;
+}
+#bannerPart .hero img {
+  margin-top: 16px;
+  margin-bottom: 44.5px;
+}
+.bannerSAKIBALHASAN h6 {
+  color: #5e3bee;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 1.5px;
+  margin-top: 119px;
+}
+.bannerSAKIBALHASAN h1 {
+  font-weight: 700;
+  font-size: 60px;
+  letter-spacing: 0;
+  line-height: 78px;
+  margin-top: 32px;
+  width: 479px;
+}
+.btns {
+  display: flex;
+}
+.btns button {
+  border: 0;
+}
+.btns .hmbtn button {
+  height: 70px;
+  width: 204px;
+  border-radius: 50px;
+  background: #5e3bee;
+  color: white;
+  margin-top: 63px;
+  margin-right: 23px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.btns .dmbtn button {
+  height: 70px;
+  width: 204px;
+  border-radius: 50px;
+  color: black;
+  background: #f9f9fc;
+  margin-top: 63px;
+  margin-right: 23px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+/* banner style css end */
+/* number style css start */
+#number{
+  text-align: center;
+  margin-top: 91px;
+}
+#number .row h2{
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0.5px;
+}
+#number .row p{
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  color: rgba(18, 18, 18, 0.708);
+  margin-top: 8px;
+}
+/* number style css end */
 /* header style css start */
 /* header style css end */
 /* header style css start */
