@@ -1,6 +1,18 @@
 /*  X-Small devices (portrait phones, less than 576px) */
 @media (max-width: 575.98px) {
-    
+    /* header Part */
+    #headerPart{
+        text-align: center;
+        justify-content: center;
+    }
+    /* banner part */
+    #bannerPart .bannerSAKIBALHASAN h6{
+        margin-top: 38px;
+    }
+    #bannerPart .btns{
+        justify-content: center;
+        
+    }
 }
 
 /*  Small devices (landscape phones, less than 768px) */

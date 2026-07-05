@@ -118,17 +118,17 @@ ol {
 }
 /* banner style css end */
 /* number style css start */
-#number{
+#number {
   text-align: center;
   margin-top: 91px;
 }
-#number .row h2{
+#number .row h2 {
   font-weight: 600;
   font-size: 48px;
   line-height: 56px;
   letter-spacing: 0.5px;
 }
-#number .row p{
+#number .row p {
   font-weight: 500;
   font-size: 16px;
   line-height: 25px;
@@ -138,8 +138,73 @@ ol {
 }
 /* number style css end */
 /* header style css start */
+.cardPart .col h6 {
+  color: #5e3bee;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  line-height: 26px;
+  margin-top: 133px;
+  margin-bottom: 12px;
+}
+.cardpPart h2 {
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 56px;
+  letter-spacing: 0.5%;
+  margin-bottom: 13px;
+}
+.cardpPart p {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  line-height: 32px;
+  color: rgba(18, 18, 18, 0.708);
+  margin-bottom: 64px;
+}
+#cardPart .cardone{
+  /* height: 286px;
+  width: 376px; */
+  padding-top: 52px;
+  padding-bottom: 52px;
+  padding-right: 35px;
+  padding-left: 34px;
+  border-radius: 24px;
+  margin-bottom: 140px;
+  align-items: center;
+}
+#cardPart .cardone:hover{
+  box-shadow: 0px 5px 40px rgba(18, 18, 18, 0.188);
+  transition: box-shadow 0.3s ;
+}
+.cardone img{
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 52px;
+  margin-bottom: 37px;
+}
+.cardone h4{
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  margin-bottom: 9px;
+}
+.cardone p{
+  margin-bottom: 47px;
+  color: rgba(18, 18, 18, 0.702);
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  width: 307px;
+  height: 63px;
+  /* margin-left: 34px;
+  margin-right: 35px; */
+}
+
 /* header style css end */
 /* header style css start */
 /* header style css start */
 /* header style css start */
 /* header style css end */
+
