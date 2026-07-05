@@ -137,7 +137,10 @@ ol {
   margin-top: 8px;
 }
 /* number style css end */
-/* header style css start */
+/* card style css start */
+#cardPart {
+  text-align: center;
+}
 .cardPart .col h6 {
   color: #5e3bee;
   font-weight: 600;
@@ -161,7 +164,7 @@ ol {
   color: rgba(18, 18, 18, 0.708);
   margin-bottom: 64px;
 }
-#cardPart .cardone{
+#cardPart .cardone {
   /* height: 286px;
   width: 376px; */
   padding-top: 52px;
@@ -172,24 +175,24 @@ ol {
   margin-bottom: 140px;
   align-items: center;
 }
-#cardPart .cardone:hover{
+#cardPart .cardone:hover {
   box-shadow: 0px 5px 40px rgba(18, 18, 18, 0.188);
-  transition: box-shadow 0.3s ;
+  transition: box-shadow 0.3s;
 }
-.cardone img{
+.cardone img {
   margin-left: auto;
   margin-right: auto;
   margin-top: 52px;
   margin-bottom: 37px;
 }
-.cardone h4{
+.cardone h4 {
   font-weight: 500;
   font-size: 20px;
   line-height: 32px;
   letter-spacing: 0.5px;
   margin-bottom: 9px;
 }
-.cardone p{
+.cardone p {
   margin-bottom: 47px;
   color: rgba(18, 18, 18, 0.702);
   font-weight: normal;
@@ -198,13 +201,69 @@ ol {
   letter-spacing: 0.5px;
   width: 307px;
   height: 63px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
   /* margin-left: 34px;
   margin-right: 35px; */
 }
+/* card style css end */
+/* about me style css start */
+#aboutme {
+  background: url(/photo/SECTIONABOUT.png);
+  padding-top: 109px;
+  padding-bottom: 137px;
+  margin-bottom: 127px;
+}
+#aboutme .row h6 {
+  color: #5e3bee;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  line-height: 26px;
+  margin-bottom: 22px;
+}
+#aboutme .row h2 {
+  color: #333333;
+  font-weight: 700;
+  font-size: 60px;
+  letter-spacing: 1px;
+  line-height: 78px;
+  margin-bottom: 15px;
+  height: 326px;
+  width: 482px;
+}
+#aboutme .row p {
+  color: #333333;
+  /* font-weight: 700; */
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  line-height: 32px;
+  height: 67px;
+  margin-bottom: 30px;
+  width: 584px;
+}
+#aboutme .row button{
+  height: 70px;
+  width: 204px;
+  border-radius: 50px;
+  border: 0;
+  background: #5e3bee;
+  color: #FFFFFF;
+}
 
+/* about me style css end */
+/* watermark style css start */
+#watermark{
+  margin-bottom: 113px;
+}
+/* watermark style css end */
+/* Selected Works Part style css start */
+
+/* Selected Works Part style css end */
+/* header style css start */
 /* header style css end */
 /* header style css start */
-/* header style css start */
+/* header style css end */
 /* header style css start */
 /* header style css end */
-
