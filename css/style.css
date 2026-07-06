@@ -331,8 +331,44 @@ ol {
   background-size: cover;
   padding-bottom: 157px;
   padding-top: 147px;
+  text-align: center;
 }
-
+.TESTIMONYPart h5 , h3 , p {
+  margin-right: auto;
+  margin-left: auto;
+}
+.TESTIMONYPart h5{
+  color: #5E3BEE;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.TESTIMONYPart h3{
+  color: #000000;
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 56px;
+  letter-spacing: 0.5px;
+  margin-bottom: 13px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.TESTIMONYPart p{
+  color: rgba(18, 18, 18, 0.714);
+  /* font-weight: 600; */
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  margin-bottom: 57px;
+  margin-right: auto;
+  margin-left: auto;
+  height: 58px;
+  width: 600px;
+}
 /* TESTIMONY style css end */
 /* header style css start */
 /* header style css end */
