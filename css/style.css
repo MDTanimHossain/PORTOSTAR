@@ -285,9 +285,55 @@ ol {
   height: 58px;
   width: 557px;
 }
+#SelectedWorksPart .card{
+  /* height: 532px; */
+  margin-top: 45px;
+  margin-bottom: 132px;
+  border-radius: 24px;
+  padding-bottom: 46px;
+  transition: box-shadow 0.3s;
+}
+#SelectedWorksPart .card:hover{
+  box-shadow: 0px 10px 50px rgba(18, 18, 18, 0.188);
+  transition: box-shadow 0.3s;
+}
+
+
+#SelectedWorksPart .card img{
+  height: 389px;
+  margin-bottom: 34px;
+  border-radius: 24px;
+}
+#SelectedWorksPart .card h5{
+  margin-bottom: 8px;
+  color: #000000;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  line-height: 32px;
+   margin-left: 47px;
+}
+#SelectedWorksPart .card p{
+  color: rgba(0, 0, 0, 0.497);
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  line-height: 24px;
+  margin-left: 47px;
+  margin-bottom: 46px;
+}
 /* Selected Works Part style css end */
-/* header style css start */
-/* header style css end */
+/* TESTIMONY style css start */
+#TESTIMONY{
+  background: url("/photo/Rectangle 11.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-bottom: 157px;
+  padding-top: 147px;
+}
+
+/* TESTIMONY style css end */
 /* header style css start */
 /* header style css end */
 /* header style css start */
