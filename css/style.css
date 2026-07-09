@@ -243,23 +243,23 @@ ol {
   margin-bottom: 30px;
   width: 584px;
 }
-#aboutme .row button{
+#aboutme .row button {
   height: 70px;
   width: 204px;
   border-radius: 50px;
   border: 0;
   background: #5e3bee;
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 /* about me style css end */
 /* watermark style css start */
-#watermark{
+#watermark {
   margin-bottom: 113px;
 }
 /* watermark style css end */
 /* Selected Works Part style css start */
-#SelectedWorksPart .SelectedWorksPart h6{
+#SelectedWorksPart .SelectedWorksPart h6 {
   color: #5e3bee;
   margin-bottom: 11px;
   font-weight: 500;
@@ -267,7 +267,7 @@ ol {
   line-height: 26px;
   letter-spacing: 1.5px;
 }
-#SelectedWorksPart .SelectedWorksPart h2{
+#SelectedWorksPart .SelectedWorksPart h2 {
   color: #000000;
   margin-bottom: 51px;
   font-weight: 600;
@@ -275,7 +275,7 @@ ol {
   line-height: 56px;
   letter-spacing: 0.5px;
 }
-#SelectedWorksPart .SelectedWorksPart p{
+#SelectedWorksPart .SelectedWorksPart p {
   color: rgba(18, 18, 18, 0.701);
   margin-bottom: 68px;
   /* font-weight: 600; */
@@ -285,7 +285,7 @@ ol {
   height: 58px;
   width: 557px;
 }
-#SelectedWorksPart .card{
+#SelectedWorksPart .card {
   /* height: 532px; */
   margin-top: 45px;
   margin-bottom: 132px;
@@ -293,27 +293,26 @@ ol {
   padding-bottom: 46px;
   transition: box-shadow 0.3s;
 }
-#SelectedWorksPart .card:hover{
+#SelectedWorksPart .card:hover {
   box-shadow: 0px 10px 50px rgba(18, 18, 18, 0.188);
   transition: box-shadow 0.3s;
 }
 
-
-#SelectedWorksPart .card img{
+#SelectedWorksPart .card img {
   height: 389px;
   margin-bottom: 34px;
   border-radius: 24px;
 }
-#SelectedWorksPart .card h5{
+#SelectedWorksPart .card h5 {
   margin-bottom: 8px;
   color: #000000;
   font-weight: 500;
   font-size: 20px;
   letter-spacing: 0.5px;
   line-height: 32px;
-   margin-left: 47px;
+  margin-left: 47px;
 }
-#SelectedWorksPart .card p{
+#SelectedWorksPart .card p {
   color: rgba(0, 0, 0, 0.497);
   font-weight: 500;
   font-size: 16px;
@@ -324,7 +323,7 @@ ol {
 }
 /* Selected Works Part style css end */
 /* TESTIMONY style css start */
-#TESTIMONY{
+#TESTIMONY {
   background: url("/photo/Rectangle 11.png");
   background-repeat: no-repeat;
   background-position: center;
@@ -333,12 +332,14 @@ ol {
   padding-top: 147px;
   text-align: center;
 }
-.TESTIMONYPart h5 , h3 , p {
+.TESTIMONYPart h5,
+h3,
+p {
   margin-right: auto;
   margin-left: auto;
 }
-.TESTIMONYPart h5{
-  color: #5E3BEE;
+.TESTIMONYPart h5 {
+  color: #5e3bee;
   font-weight: 500;
   font-size: 16px;
   line-height: 26px;
@@ -347,7 +348,7 @@ ol {
   margin-right: auto;
   margin-left: auto;
 }
-.TESTIMONYPart h3{
+.TESTIMONYPart h3 {
   color: #000000;
   font-weight: 600;
   font-size: 44px;
@@ -357,7 +358,7 @@ ol {
   margin-right: auto;
   margin-left: auto;
 }
-.TESTIMONYPart p{
+.TESTIMONYPart p {
   color: rgba(18, 18, 18, 0.714);
   /* font-weight: 600; */
   font-size: 16px;
@@ -370,6 +371,82 @@ ol {
   width: 600px;
 }
 /* TESTIMONY style css end */
+/* TESTIMONY card part style css start */
+.testimonyPart {
+  padding-top: 44px;
+  padding-bottom: 44px;
+  padding-left: 42px;
+  padding-right: 58px;
+}
+/* .testimonyPart:hover{
+  box-shadow: 0px 10px 50px rgba(18, 18, 18, 0.188);
+  transition: box-shadow 0.3s;
+} */
+.star {
+  height: 24px;
+  width: 141px;
+  color: #eec01c;
+  text-align: left;
+  margin-bottom: 34px;
+}
+.testimonytextPart {
+  width: 450px;
+  margin-bottom: 27px;
+}
+.testimonytextPart p {
+  text-align: left;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  line-height: 26px;
+  color: #000000;
+  width: 450px;
+  margin-bottom: 27px;
+}
+.testimonytextPart,
+.testimonytextPart p {
+  width: 100%;
+}
+.tastimonifooterPart {
+  padding-top: 27px;
+}
+.testimonyflex {
+  /* height: 64px; */
+  width: 216px;
+  /* align-items: center;
+  justify-content: center;
+  display: flex; */
+}
+.testimonifooterimagePart img {
+  border-radius: 50px;
+  height: 64px;
+  width: 64px;
+  /* position: absolute; */
+}
+.tastimonifooterPart {
+  justify-content: space-between;
+  align-items: center;
+  /* display: flex; */
+  align-items: center;
+  /* margin-top: 27px; */
+}
+.tastimonifooterPart,
+.tastimonifooterPart h5 {
+  color: #000000;
+  margin-top: 27px;
+  text-align: left;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+}
+/* TESTIMONY card part style css end */
+/* header style css start */
+/* header style css end */
+/* header style css start */
+/* header style css end */
+/* header style css start */
+/* header style css end */
 /* header style css start */
 /* header style css end */
 /* header style css start */
