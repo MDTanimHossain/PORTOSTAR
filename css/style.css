@@ -324,7 +324,7 @@ ol {
 /* Selected Works Part style css end */
 /* TESTIMONY style css start */
 #TESTIMONY {
-  background: url("/photo/Rectangle 11.png");
+  /* background: url("/photo/Rectangle 11.png"); */
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -333,8 +333,8 @@ ol {
   text-align: center;
 }
 .TESTIMONYPart h5,
-h3,
-p {
+.TESTIMONYPart h3,
+.TESTIMONYPart p {
   margin-right: auto;
   margin-left: auto;
 }
@@ -367,84 +367,130 @@ p {
   margin-bottom: 57px;
   margin-right: auto;
   margin-left: auto;
-  height: 58px;
-  width: 600px;
+  max-width: 600px;
+  width: 100%;
+  height: auto;
 }
 /* TESTIMONY style css end */
 /* TESTIMONY card part style css start */
-.testimonyPart {
-  padding-top: 44px;
-  padding-bottom: 44px;
-  padding-left: 42px;
-  padding-right: 58px;
-}
-/* .testimonyPart:hover{
-  box-shadow: 0px 10px 50px rgba(18, 18, 18, 0.188);
-  transition: box-shadow 0.3s;
-} */
+.testimonyPart,
 .star {
-  height: 24px;
-  width: 141px;
   color: #eec01c;
   text-align: left;
-  margin-bottom: 34px;
 }
 .testimonytextPart {
-  width: 450px;
+  text-align: left;
   margin-bottom: 27px;
 }
 .testimonytextPart p {
-  text-align: left;
-  font-weight: 500;
+  width: 484px;
+  height: auto;
+  margin: 20px 0;
   font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0;
+  width: 484px;
+  font-weight: 500;
   letter-spacing: 1.5px;
   line-height: 26px;
   color: #000000;
-  width: 450px;
-  margin-bottom: 27px;
 }
-.testimonytextPart,
-.testimonytextPart p {
-  width: 100%;
+.testimonyPart .col-sm-6 {
+  background: #fff;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  height: 369px;
+  width: 584px;
 }
-.tastimonifooterPart {
-  padding-top: 27px;
-}
-.testimonyflex {
-  /* height: 64px; */
-  width: 216px;
-  /* align-items: center;
-  justify-content: center;
-  display: flex; */
+.comment {
+  height: 45px;
+  width: 45px;
 }
 .testimonifooterimagePart img {
-  border-radius: 50px;
   height: 64px;
   width: 64px;
-  /* position: absolute; */
+  border-radius: 100px;
+}
+.testimonyPart .row {
+  justify-content: space-evenly;
+}
+.testimonyflex {
+  width: 216px;
+  display: flex;
+  justify-content: space-between;
+  height: 64px;
 }
 .tastimonifooterPart {
+  display: flex;
   justify-content: space-between;
-  align-items: center;
-  /* display: flex; */
-  align-items: center;
-  /* margin-top: 27px; */
 }
-.tastimonifooterPart,
-.tastimonifooterPart h5 {
+.profileName {
+  height: 54px;
+  gap: 0;
+}
+.profileName h5 {
   color: #000000;
-  margin-top: 27px;
-  text-align: left;
   font-weight: 500;
   font-size: 18px;
   line-height: 32px;
   letter-spacing: 0.5px;
 }
+.profileName p {
+  color: #0000007c;
+  /* font-weight: 500; */
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+}
 /* TESTIMONY card part style css end */
-/* header style css start */
-/* header style css end */
-/* header style css start */
-/* header style css end */
+/* Question Part style css start */
+#questionPart {
+  align-items: center;
+  text-align: center;
+  margin-bottom: 130px;
+}
+#questionPart .container {
+  background: url(/photo/interested.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 112px;
+  padding-bottom: 126px;
+  text-align: center;
+  border-radius: 24px;
+}
+.qoestionpartButton {
+  gap: 2px;
+  display: flex;
+}
+.qoestionpartButton {
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 19px;
+}
+.questiontextPart h6 {
+  color: #333333;
+  width: 606px;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 72px;
+  letter-spacing: 0.5px;
+  margin: 0 auto;
+}
+.questiontextPart button {
+  border: 0;
+  border-radius: 50px;
+  background: #5e3bee;
+  color: white;
+  padding-top: 24px;
+  padding-bottom: 26px;
+  padding-left: 40px;
+  padding-right: 38px;
+}
+/* Question Part style css end */
+/* Footer part style css start */
+/* Footer part style css end */
 /* header style css start */
 /* header style css end */
 /* header style css start */
