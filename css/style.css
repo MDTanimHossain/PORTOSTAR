@@ -490,6 +490,84 @@ ol {
 }
 /* Question Part style css end */
 /* Footer part style css start */
+#footerPart .container {
+  background: url(/photo/footerbg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 112px;
+  padding-bottom: 44px;
+  padding-right: 152px;
+  padding-left: 152px;
+  color: white;
+}
+#footerPart .col-md-7 img {
+  width: auto;
+  height: 42px;
+  margin-bottom: 22px;
+}
+#footerPart .col-md-7 p {
+  width: 379px;
+  height: auto;
+  font-style: 16px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  margin-bottom: 63px;
+}
+.footerEmail {
+  align-items: center;
+
+  justify-content: center;
+}
+.footerEmail {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  margin-bottom: 26px;
+  margin-left: 119px;
+}
+.numberPart {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  margin-bottom: 30px;
+  margin-left: 119px;
+}
+.footerlogoPart {
+  height: 42px;
+  width: 266px;
+  margin-left: 119px;
+}
+#footerPart .footerlist {
+  display: flex;
+  justify-content: space-between;
+  /* margin-left: 0; */
+}
+.footerlistPart {
+  width: 405px;
+  margin-left: 0px;
+  padding-left: 0;
+  margin-top: 52px;
+}
+.footerlistPart .footerlist li{
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  line-height: 22px;
+}
+.rightPart{
+  text-align: center;
+  margin-top: 48px;
+  width: 89px;
+  margin-left: 347px;
+  margin-right: 216px;
+}
+.rightPart p{
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.603);
+}
+/* .footerEmail i{
+  width: 20px;
+  height: 20px;
+} */
 /* Footer part style css end */
 /* header style css start */
 /* header style css end */
