@@ -1,34 +1,301 @@
 /*  X-Small devices (portrait phones, less than 576px) */
 @media (max-width: 575.98px) {
-    /* header Part */
-    #headerPart{
+    /* Header/nav: stack items, center brand */
+    #headerPart .navbar-brand img {
+        margin-top: 18px;
+        margin-bottom: 18px;
+        height: auto;
+        max-height: 48px;
+    }
+    #headerPart .collapse ul {
+        display: block;
+        padding: 0 20px;
+    }
+    #headerPart .collapse ul li {
+        display: block;
         text-align: center;
-        justify-content: center;
+        margin: 6px 0;
     }
-    /* banner part */
-    #bannerPart .bannerSAKIBALHASAN h6{
-        margin-top: 38px;
+    #headerPart .collapse ul li a {
+        display: inline-block;
+        margin-right: 0;
+        padding: 10px 12px;
     }
-    #bannerPart .btns{
+    .headerbtn {
+        display: flex;
         justify-content: center;
-        
+        margin: 12px 0 18px;
+    }
+    .headerbtn button {
+        width: 170px;
+        height: 48px;
+        font-size: 15px;
+    }
+
+    /* Banner: stack and scale text */
+    #bannerPart .bannerSAKIBALHASAN h6 {
+        margin-top: 20px;
+        font-size: 14px;
+    }
+    #bannerPart .bannerSAKIBALHASAN h1 {
+        font-size: 32px;
+        line-height: 40px;
+        width: 100%;
+        margin-top: 18px;
+    }
+    #bannerPart .container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    #bannerPart .row {
+        flex-direction: column;
+    }
+    #bannerPart .row > .col {
+        width: 100%;
+        max-width: 100%;
+    }
+    #bannerPart .row > .col:last-child {
+        margin-top: 24px;
+    }
+    #bannerPart .hero {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        overflow: hidden;
+    }
+    #bannerPart .hero img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0;
+    }
+    .btns {
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+    }
+    .btns .hmbtn button,
+    .btns .dmbtn button {
+        margin: 12px auto;
+        width: 100%;
+        max-width: 340px;
+        height: 64px;
+        font-size: 16px;
+        padding: 0 18px;
+    }
+
+    /* Make image full-width and positioned below buttons */
+    /* #bannerPart {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    } */
+    #bannerPart .bannerSAKIBALHASAN {
+        order: 1;
+        padding: 0 16px;
+        text-align: center;
+    }
+    #bannerPart .btns {
+        order: 2;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 0 16px 12px;
+    }
+    .btns .hmbtn button,
+    .btns .dmbtn button {
+        width: 100%;
+        max-width: none;
+    }
+    #bannerPart .hero {
+        order: 3;
+        width: 100%;
+    }
+    #bannerPart .hero img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0;
+        border-radius: 12px;
+    }
+
+    /* Cards and selected works: full width stack */
+    #cardPart .cardone {
+        width: 92%;
+        margin: 0 auto 32px;
+        padding: 28px;
+    }
+    #SelectedWorksPart .card {
+        margin-left: 0;
+        margin-right: 0;
+        width: 92%;
+        margin: 24px auto 40px;
+    }
+    #SelectedWorksPart .card img {
+        height: auto;
+        width: 100%;
+        border-radius: 16px;
+    }
+
+    /* About section */
+    #aboutme {
+        padding-top: 48px;
+        padding-bottom: 48px;
+        margin-bottom: 48px;
+        background-size: cover;
+    }
+    #aboutme .row h2 {
+        font-size: 28px;
+        height: auto;
+        width: 100%;
+    }
+    #aboutme .row p {
+        width: 100%;
+    }
+
+    /* Testimony and cards */
+    .testimonyPart .col-sm-6 {
+        width: 92%;
+        margin: 0 auto 20px;
+        height: auto;
+    }
+
+    /* Footer: stack and center */
+    #footerPart .container {
+        padding-left: 20px;
+        padding-right: 20px;
+        text-align: center;
+    }
+    #footerPart .col-md-7,
+    #footerPart .col-md-5 {
+        text-align: center;
+    }
+    #footerPart .col-md-7 img {
+        margin: 0 auto 22px;
+        display: inline-block;
+    }
+    #footerPart .col-md-7 p {
+        margin: 0 auto 24px;
+        width: 100%;
+        max-width: 379px;
+    }
+    .footerlistPart {
+        width: 100%;
+        margin-top: 20px;
+        display: block;
+        padding-left: 0;
+    }
+    .footerlistPart .footerlist {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+    }
+    .footerlistPart .footerlist li {
+        text-align: center;
+        width: 100%;
+        max-width: 240px;
+    }
+    .footerEmail,
+    .numberPart,
+    .footerlogoPart,
+    .rightPart {
+        margin-left: 0;
+        margin-right: 0;
+        text-align: center;
+    }
+    .footerEmail,
+    .numberPart {
+        justify-content: center;
+        display: flex;
+        gap: 8px;
+    }
+    .footerlogoPart {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        width: auto;
+        margin: 0 auto 24px;
+    }
+    .rightPart {
+        width: auto;
+        margin: 24px auto 0;
+    }
+}
+
+@media (min-width: 576px) {
+    /* restore standard desktop banner layout for larger screens */
+    #bannerPart .hero {
+        width: auto;
+        position: static;
+        left: auto;
+        right: auto;
+        margin: 0;
+        overflow: hidden;
+    }
+    #bannerPart .row {
+        flex-direction: row;
     }
 }
 
 /*  Small devices (landscape phones, less than 768px) */
 @media (max-width: 767.98px) {
+    /* Similar to xs but allow slightly larger fonts */
+    #bannerPart .bannerSAKIBALHASAN h1 {
+        font-size: 40px;
+        line-height: 52px;
+    }
+    .headerbtn button {
+        width: 180px;
+    }
+    #cardPart .cardone {
+        width: 88%;
+    }
+    #SelectedWorksPart .card {
+        width: 88%;
+    }
 }
 
 /*  Medium devices (tablets, less than 992px) */
 @media (max-width: 991.98px) {
+    /* Two-column content should collapse to single column where needed */
+    .row {
+        flex-wrap: wrap;
+    }
+    #aboutme .row {
+        display: block;
+    }
+    #SelectedWorksPart .card {
+        width: 80%;
+        margin: 32px auto;
+    }
+    .btns {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
 }
 
 /*  Large devices (desktops, less than 1200px) */
 @media (max-width: 1199.98px) {
+    /* Slight spacing adjustments for medium-large screens */
+    #headerPart .collapse ul li a {
+        margin-right: 24px;
+    }
 }
 
 /*  X-Large devices (large desktops, less than 1400px) */
 @media (max-width: 1399.98px) {
+    /* keep defaults for large screens */
 }
 
 /*  XX-Large devices (larger desktops) */
