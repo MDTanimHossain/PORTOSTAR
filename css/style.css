@@ -186,6 +186,11 @@ color: #ffffff;
   color: rgba(18, 18, 18, 0.708);
   margin-top: 8px;
 }
+#number .col-md-6{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
 /* number style css end */
 
 
@@ -194,7 +199,7 @@ color: #ffffff;
 #cardPart {
   text-align: center;
 }
-.cardPart .col h6 {
+.cardPart h6 {
   color: #5e3bee;
   font-weight: 600;
   font-size: 16px;
@@ -218,8 +223,8 @@ color: #ffffff;
   margin-bottom: 64px;
 }
 #cardPart .cardone {
-  /* height: 286px;
-  width: 376px; */
+  height: 286px;
+  width: 376px;
   padding-top: 52px;
   padding-bottom: 52px;
   padding-right: 35px;
@@ -575,16 +580,16 @@ color: #ffffff;
   background: #4e2dd5;
 }
 /* Question Part style css end */
+
+
+
 /* Footer part style css start */
 #footerPart .container {
-  background: url(/photo/footerbg.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  background: #333333;
   padding-top: 80px;
   padding-bottom: 44px;
-  padding-right: 24px;
-  padding-left: 24px;
+  padding-right: 152px;
+  padding-left: 151px;
   color: white;
 }
 #footerPart .col-md-7 img {

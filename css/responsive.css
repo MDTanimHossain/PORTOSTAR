@@ -88,11 +88,7 @@
     }
 
     /* Make image full-width and positioned below buttons */
-    /* #bannerPart {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-    } */
+
     #bannerPart .bannerSAKIBALHASAN {
         order: 1;
         padding: 0 16px;
@@ -134,7 +130,7 @@
     #SelectedWorksPart .card {
         margin-left: 0;
         margin-right: 0;
-        width: 92%;
+        width: 100%;
         margin: 24px auto 40px;
     }
     #SelectedWorksPart .card img {
